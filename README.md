@@ -24,7 +24,7 @@
 
 ㅤㅤㅤ🌑 𝐃𝐀𝐑𝐊 𝐍𝐎𝐕𝐀 𝐀𝐈 🤖
 <p align="center">
-  <img src="https://files.catbox.moe/gqz6zv.jpg" width="250" style="border-radius:50%; border:4px solid #00ff88; box-shadow:0 0 30px #00ff88;" />
+  <img src="https://i.postimg.cc/WbjmGDWZ/file-000000000d7c82109befb98d54d6fd82.png" width="250" style="border-radius:50%; border:4px solid #00ff88; box-shadow:0 0 30px #00ff88;" />
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 > **Power • Speed • Intelligence** - The most advanced AI web app with dual core, typing passing, voice, file upload, memory and premium hacker terminal.
 
 <p align="center">
-  <img src="https://files.catbox.moe/gqz6zv.jpg" width="180" style="border-radius:20px;" />
+  <img src="https://i.postimg.cc/WbjmGDWZ/file-000000000d7c82109befb98d54d6fd82.png" width="180" style="border-radius:20px;" />
 </p>
 
 ### 📊 NOVA STATS
@@ -279,7 +279,7 @@ Note: All features depend on your API keys and backend running.
 
 ㅤㅤㅤㅤㅤㅤ🔥 𝐍𝐎𝐕𝐀 𝐍𝐄𝐕𝐄𝐑 𝐃𝐈𝐄𝐒! 🔥
 <p align="center">
-  <img src="https://files.catbox.moe/gqz6zv.jpg" width="260" style="border-radius:50%; border:4px solid #00ff88; box-shadow:0 0 40px #00ff88;" />
+  <img src="https://i.postimg.cc/WbjmGDWZ/file-000000000d7c82109befb98d54d6fd82.png" width="260" style="border-radius:50%; border:4px solid #00ff88; box-shadow:0 0 40px #00ff88;" />
 </p>
 
 <h1 align="center">𝐃𝐀𝐑𝐊-𝐍𝐎𝐕𝐀-𝐀𝐈</h1>
