@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">✦ <b>Nova AI</b></div>
+      <div class="controls">
+        <select id="style"></select>
+        <select id="model">
+          <option value="groq">⚡ Nova Fast (Groq)</option>
+          <option value="gemini">🧠 Nova Smart (Gemini)</option>
+        </select>
+      </div>
+    </header>
+    <main id="messages">
+      <div class="msg ai"><b>Nova AI</b><span>Hey! I'm Nova AI ✨ Ask me anything. Choose a style on top.</span></div>
+    </main>
+    <footer class="composer">
+      <input id="input" placeholder="Ask Nova AI anything..." autocomplete="off" />
+      <button onclick="send()">➤</button>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
