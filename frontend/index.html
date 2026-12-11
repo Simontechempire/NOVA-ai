@@ -3,28 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nova AI</title>
+  <title>NOVA AI // TERMINAL</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <canvas id="matrix"></canvas>
+  <div class="scanline"></div>
+
   <div class="app">
-    <header class="topbar">
-      <div class="logo">✦ <b>Nova AI</b></div>
-      <div class="controls">
-        <select id="style"></select>
-        <select id="model">
-          <option value="groq">⚡ Nova Fast (Groq)</option>
-          <option value="gemini">🧠 Nova Smart (Gemini)</option>
-        </select>
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-box">N<span>_</span></div>
+        <div>
+          <h1>NOVA<span>AI</span></h1>
+          <p>v4.0 // PREMIUM</p>
+        </div>
+        <div class="live-dot"></div>
       </div>
-    </header>
-    <main id="messages">
-      <div class="msg ai"><b>Nova AI</b><span>Hey! I'm Nova AI ✨ Ask me anything. Choose a style on top.</span></div>
+
+      <div class="status-card">
+        <div class="status-row"><span>SYSTEM</span><b class="green">ONLINE</b></div>
+        <div class="status-row"><span>CORE</span><b id="coreStatus">GROQ // FAST</b></div>
+        <div class="status-row"><span>LATENCY</span><b id="latency">-- ms</b></div>
+        <div class="bar"><div class="fill" id="cpuBar"></div></div>
+        <div class="status-row small"><span>CPU LOAD</span><span id="cpuText">32%</span></div>
+        <div class="bar"><div class="fill purple" id="memBar"></div></div>
+        <div class="status-row small"><span>MEMORY</span><span id="memText">64%</span></div>
+      </div>
+
+      <div class="side-label">AI PERSONA // SELECT MODE</div>
+      <div class="personas" id="personas"></div>
+
+      <div class="side-label">MODEL CORE</div>
+      <div class="model-switch">
+        <button class="model-btn active" data-model="groq" onclick="setModel('groq', this)">⚡ GROQ<br><small>NOVA FAST</small></button>
+        <button class="model-btn" data-model="gemini" onclick="setModel('gemini', this)">🧠 GEMINI<br><small>NOVA SMART</small></button>
+      </div>
+
+      <div class="terminal-mini">
+        <div class="mini-head">● ● ● system.log</div>
+        <div id="sysLog">> initializing nova core...<br>> connection secure...<br>> ready.</div>
+      </div>
+
+      <button class="clear-btn" onclick="clearChat()">[ CLEAR TERMINAL ]</button>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <header class="topbar">
+        <div class="top-left">
+          <span class="breadcrumb">ROOT / NOVA_AI / CHAT</span>
+          <h2 id="currentPersona">NORMAL MODE <span class="cursor">_</span></h2>
+        </div>
+        <div class="top-right">
+          <div class="chip">🔒 ENCRYPTED</div>
+          <div class="chip green-chip">● LIVE</div>
+          <div class="time" id="clock">00:00:00</div>
+        </div>
+      </header>
+
+      <div class="stats-row">
+        <div class="stat"><span>MESSAGES</span><b id="msgCount">0</b></div>
+        <div class="stat"><span>SESSION</span><b id="sessionId">NOVA-001</b></div>
+        <div class="stat"><span>MODE</span><b id="modeStat">NORMAL</b></div>
+        <div class="stat"><span>UPTIME</span><b id="uptime">00:00</b></div>
+      </div>
+
+      <div id="messages" class="messages">
+        <div class="msg ai">
+          <div class="msg-head"><span class="avatar">N</span><b>NOVA_AI // SYSTEM</b><span class="msg-time">NOW</span></div>
+          <div class="msg-body">ACCESS GRANTED. Welcome back, Operator.<br><br>I am <b>NOVA AI</b> - your premium terminal intelligence.<br>Select a persona on the left, choose your core, and type a command below.<br><br><span class="cmd-hint">Try: "hack my homework" / "explain like hacker" / "write code"</span></div>
+        </div>
+      </div>
+
+      <div class="suggestions">
+        <button onclick="quickAsk('Write a hacker-style Python script')">💻 Write Code</button>
+        <button onclick="quickAsk('Explain AI like a hacker')">🕶️ Explain AI</button>
+        <button onclick="quickAsk('Give me a startup idea')">🚀 Startup Idea</button>
+        <button onclick="quickAsk('Roast me funny')">😂 Roast Me</button>
+      </div>
+
+      <footer class="composer">
+        <span class="prompt">root@nova:~$</span>
+        <input id="input" placeholder="type your command / question..." autocomplete="off" />
+        <button class="send-btn" onclick="send()">EXECUTE ➤</button>
+      </footer>
+      <p class="footer-note">NOVA AI v4.0 • GROQ + GEMINI DUAL CORE • TERMINAL EDITION • PRESS ENTER TO EXECUTE</p>
     </main>
-    <footer class="composer">
-      <input id="input" placeholder="Ask Nova AI anything..." autocomplete="off" />
-      <button onclick="send()">➤</button>
-    </footer>
   </div>
   <script src="app.js"></script>
 </body>
